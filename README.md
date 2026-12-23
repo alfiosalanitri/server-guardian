@@ -7,6 +7,8 @@ A bash script that monitors server health and sends Telegram alerts when:
 - A systemd service has failed
 - Disk usage exceeds a configured threshold
 
+> 🎬 Video walkthrough: [server-guardian: Linux server monitoring with Telegram alerts in one Bash script](https://www.youtube.com/watch?v=Vh-EhlVGXL8)
+
 > 📖 Full write-up (how it works, design choices, limitations): [alfiosalanitri.it/projects/server-guardian](https://www.alfiosalanitri.it/projects/server-guardian)
 
 ---
